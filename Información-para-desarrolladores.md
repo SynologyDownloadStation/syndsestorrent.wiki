@@ -8,7 +8,7 @@
 
 * [Netbeans HTML5 & PHP](https://netbeans.org/downloads/) (se utiliza en el proyecto)
 * [Virtualbox](https://www.virtualbox.org/wiki/Downloads) (si no se dispone de un Synology)
-* * [Máquina Virtual de Synology DSM 5.2 Update 1 de Virtualbox](https://mega.nz/#!4EcBXLzY!82izN7hwhcFh-EpklB_O-6CqFiIBWRy4bMBis2cVPsI)
+* * [Máquina Virtual de Synology DSM 5.2 Update 1 de Virtualbox](https://mega.nz/#!4EcBXLzY!82izN7hwhcFh-EpklB_O-6CqFiIBWRy4bMBis2cVPsI) o la [lista de release](http://ukdl.synology.com/download/DSM/release/)
 * * * usuario/contraseña: admin
 
 
